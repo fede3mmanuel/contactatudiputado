@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>¿Cómo contactar a mi diputado? — Encuentra el email de tu representante federal | México</title>
+    <meta name="description" content="¿Quieres escribirle a tu diputado federal? Busca por estado o distrito electoral y encuentra su correo electrónico institucional. Envíale un mensaje con un clic. Directorio actualizado de los 500 diputados de la LXVI Legislatura.">
+    <meta name="keywords" content="cómo contactar a mi diputado, email diputado federal, correo electrónico diputados México, escribir a mi diputado, directorio diputados LXVI legislatura, quién es mi diputado, buscar diputado por distrito, Cámara de Diputados contacto, representante federal México, participación ciudadana México">
+    <meta name="author" content="Contacta a tu Diputado">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://contactatudiputado.org/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="¿Cómo contactar a mi diputado? — Encuentra su email y escríbele">
+    <meta property="og:description" content="Busca a tu diputado federal por estado o distrito electoral. Encuentra su correo y envíale un mensaje con un clic. Directorio de los 500 diputados de la LXVI Legislatura.">
+    <meta property="og:url" content="https://contactatudiputado.org/">
+    <meta property="og:site_name" content="Contacta a tu Diputado">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:image" content="https://contactatudiputado.org/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Contacta a tu Diputado — Directorio de representantes federales de México">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="¿Cómo contactar a mi diputado? — Encuentra su email">
+    <meta name="twitter:description" content="Busca a tu diputado federal por estado o distrito. Envíale un correo con un clic. Directorio LXVI Legislatura.">
+    <meta name="twitter:image" content="https://contactatudiputado.org/og-image.png">
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Contacta a tu Diputado",
+        "url": "https://contactatudiputado.org",
+        "description": "Directorio de diputados federales de México. Encuentra a tu representante por estado y distrito electoral.",
+        "inLanguage": "es-MX",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://contactatudiputado.org/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon & PWA -->
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#006847">
+
+    <!-- Analytics (GoatCounter — privacy-friendly, no cookies) -->
+    <script data-goatcounter="https://contactatudiputado.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+
+    <style>
+        /* ============================================================
+           CSS VARIABLES
+           ============================================================ */
+        :root {
+            --color-bg: #FAFAF7;
+            --color-surface: #FFFFFF;
+            --color-text: #1A1A1A;
+            --color-text-secondary: #5A5A5A;
+            --color-text-muted: #8A8A8A;
+            --color-accent: #006847;
+            --color-accent-light: #E8F5EE;
+            --color-accent-dark: #004D33;
+            --color-red: #CE1126;
+            --color-red-light: #FFF0F2;
+            --color-border: #E5E5E0;
+            --color-border-light: #F0F0EB;
+            --font-display: 'DM Serif Display', Georgia, serif;
+            --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.10);
+            --radius: 12px;
+            --radius-sm: 8px;
+        }
+
+        /* ============================================================
+           RESET & BASE
+           ============================================================ */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            font-size: 17px;
+            font-weight: 400;
+        }
+
+        ::selection {
+            background: var(--color-accent);
+            color: white;
+        }
+
+        a { color: var(--color-accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        /* ============================================================
+           LAYOUT
+           ============================================================ */
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ============================================================
+           TOP BAR (tricolor accent)
+           ============================================================ */
+        .topbar {
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-accent) 33%, white 33%, white 66%, var(--color-red) 66%);
+        }
+
+        /* ============================================================
+           HERO
+           ============================================================ */
+        .hero {
+            padding: 72px 0 56px;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-accent);
+            background: var(--color-accent-light);
+            padding: 6px 16px;
+            border-radius: 100px;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            line-height: 1.15;
+            color: var(--color-text);
+            margin-bottom: 16px;
+            font-weight: 400;
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--color-accent);
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: var(--color-text-secondary);
+            max-width: 520px;
+            margin: 0 auto;
+            line-height: 1.65;
+        }
+
+        /* ============================================================
+           SEARCH SECTION
+           ============================================================ */
+        .search-section {
+            padding: 0 0 48px;
+        }
+
+        .search-card {
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .search-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--color-accent);
+        }
+
+        .search-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--color-text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 10px;
+        }
+
+        .search-input-wrap {
+            position: relative;
+        }
+
+        .search-input-wrap svg {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--color-text-muted);
+            pointer-events: none;
+        }
+
+        #searchInput {
+            width: 100%;
+            padding: 16px 16px 16px 50px;
+            font-family: var(--font-body);
+            font-size: 17px;
+            border: 2px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            background: var(--color-bg);
+            color: var(--color-text);
+            transition: border-color 0.2s, box-shadow 0.2s;
+            outline: none;
+        }
+
+        #searchInput:focus {
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 3px rgba(0, 104, 71, 0.1);
+        }
+
+        #searchInput::placeholder {
+            color: var(--color-text-muted);
+        }
+
+        .search-hint {
+            margin-top: 10px;
+            font-size: 14px;
+            color: var(--color-text-muted);
+        }
+
+        .search-hint a {
+            color: var(--color-accent);
+            font-weight: 500;
+        }
+
+        /* INE tip */
+        .ine-tip {
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        .ine-tip summary {
+            color: var(--color-accent);
+            cursor: pointer;
+            font-weight: 500;
+            padding: 6px 0;
+        }
+
+        .ine-tip summary:hover {
+            text-decoration: underline;
+        }
+
+        .ine-tip-content {
+            margin-top: 10px;
+            padding: 16px;
+            background: var(--color-accent-light);
+            border-radius: var(--radius-sm);
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--color-text-secondary);
+        }
+
+        .ine-tip-content p {
+            margin-bottom: 8px;
+        }
+
+        .ine-tip-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .ine-note {
+            font-size: 12px;
+            color: var(--color-text-muted);
+            font-style: italic;
+        }
+
+        /* Section result card */
+        .section-result {
+            background: var(--color-accent-light);
+            border: 1px solid #c8e6d5;
+            border-radius: var(--radius-sm);
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .section-result strong {
+            color: var(--color-accent-dark);
+        }
+
+        /* ============================================================
+           RESULTS
+           ============================================================ */
+        #results {
+            margin-top: 24px;
+        }
+
+        .result-count {
+            font-size: 14px;
+            color: var(--color-text-muted);
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+
+        .result-item:hover {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .result-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .result-name {
+            font-family: var(--font-display);
+            font-size: 19px;
+            color: var(--color-text);
+            margin-bottom: 4px;
+            font-weight: 400;
+        }
+
+        .result-meta {
+            font-size: 14px;
+            color: var(--color-text-secondary);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+        }
+
+        .result-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .result-partido {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            padding: 2px 8px;
+            border-radius: 4px;
+            background: var(--color-border-light);
+            color: var(--color-text-secondary);
+        }
+
+        .mailto-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background: var(--color-accent);
+            color: white;
+            font-family: var(--font-body);
+            font-size: 15px;
+            font-weight: 600;
+            border: none;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background 0.2s, transform 0.1s;
+            flex-shrink: 0;
+        }
+
+        .mailto-btn:hover {
+            background: var(--color-accent-dark);
+            text-decoration: none;
+            transform: translateY(-1px);
+        }
+
+        .mailto-btn:active {
+            transform: translateY(0);
+        }
+
+        .mailto-btn svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--color-text-muted);
+        }
+
+        .no-results p {
+            margin-bottom: 8px;
+        }
+
+        .no-results .emoji {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        /* Result actions row */
+        .result-actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .share-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            background: var(--color-surface);
+            color: var(--color-text-secondary);
+            cursor: pointer;
+            transition: border-color 0.2s, color 0.2s;
+            flex-shrink: 0;
+        }
+
+        .share-btn:hover {
+            border-color: var(--color-accent);
+            color: var(--color-accent);
+        }
+
+        /* Templates panel */
+        .templates-panel {
+            width: 100%;
+            padding-top: 16px;
+            margin-top: 16px;
+            border-top: 1px solid var(--color-border-light);
+        }
+
+        .templates-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--color-text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .templates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 8px;
+        }
+
+        .template-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 16px;
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            font-size: 14px;
+            color: var(--color-text);
+            text-decoration: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .template-card:hover {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-sm);
+            text-decoration: none;
+        }
+
+        .template-label {
+            font-weight: 500;
+        }
+
+        .template-arrow {
+            color: var(--color-accent);
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .templates-hint {
+            margin-top: 10px;
+            font-size: 13px;
+            color: var(--color-text-muted);
+            font-style: italic;
+        }
+
+        /* Update result-item to wrap templates */
+        .result-item {
+            background: var(--color-bg);
+            border: 1px solid var(--color-border-light);
+            border-radius: var(--radius-sm);
+            padding: 20px 24px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        /* ============================================================
+           REASONS SECTION
+           ============================================================ */
+        .reasons-section {
+            padding: 48px 0 56px;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .reasons-section h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.6rem, 3.5vw, 2rem);
+            text-align: center;
+            margin-bottom: 12px;
+            font-weight: 400;
+        }
+
+        .reasons-section > .container > p {
+            text-align: center;
+            color: var(--color-text-secondary);
+            max-width: 480px;
+            margin: 0 auto 40px;
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .reason-card {
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            padding: 28px 24px;
+            transition: box-shadow 0.25s, transform 0.25s;
+        }
+
+        .reason-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .reason-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            font-size: 22px;
+        }
+
+        .reason-card h3 {
+            font-family: var(--font-display);
+            font-size: 18px;
+            margin-bottom: 8px;
+            font-weight: 400;
+        }
+
+        .reason-card p {
+            font-size: 15px;
+            color: var(--color-text-secondary);
+            line-height: 1.6;
+        }
+
+        .ri-green { background: var(--color-accent-light); }
+        .ri-red { background: var(--color-red-light); }
+        .ri-neutral { background: #F5F5F0; }
+
+        /* ============================================================
+           HOW-TO SECTION
+           ============================================================ */
+        .howto-section {
+            padding: 48px 0 56px;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .howto-section h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.6rem, 3.5vw, 2rem);
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .howto-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+        .howto-step {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            border-radius: 50%;
+            background: var(--color-accent);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-size: 18px;
+        }
+
+        .step-content h3 {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .step-content p {
+            font-size: 15px;
+            color: var(--color-text-secondary);
+        }
+
+        /* ============================================================
+           FAQ SECTION (SEO)
+           ============================================================ */
+        .faq-section {
+            padding: 48px 0 56px;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .faq-section h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.6rem, 3.5vw, 2rem);
+            text-align: center;
+            margin-bottom: 32px;
+            font-weight: 400;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--color-border-light);
+            padding: 20px 0;
+        }
+
+        .faq-item:first-child {
+            border-top: 1px solid var(--color-border-light);
+        }
+
+        .faq-question {
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq-question::before {
+            content: '+';
+            font-size: 20px;
+            color: var(--color-accent);
+            font-weight: 300;
+            flex-shrink: 0;
+            width: 20px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .faq-item.open .faq-question::before {
+            content: '−';
+        }
+
+        .faq-answer {
+            font-size: 15px;
+            color: var(--color-text-secondary);
+            line-height: 1.65;
+            padding-left: 32px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, opacity 0.3s;
+            opacity: 0;
+        }
+
+        .faq-item.open .faq-answer {
+            max-height: 300px;
+            opacity: 1;
+        }
+
+        /* ============================================================
+           SEO CONTEXT SECTION
+           ============================================================ */
+        .seo-section {
+            padding: 48px 0 56px;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .seo-section h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.4rem, 3vw, 1.7rem);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .seo-section p {
+            font-size: 15px;
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+            margin-bottom: 14px;
+        }
+
+        .seo-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .footer {
+            border-top: 1px solid var(--color-border);
+            padding: 32px 0;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 14px;
+            color: var(--color-text-muted);
+            line-height: 1.7;
+        }
+
+        .footer a {
+            color: var(--color-text-secondary);
+            font-weight: 500;
+        }
+
+        /* ============================================================
+           RESPONSIVE
+           ============================================================ */
+        @media (max-width: 600px) {
+            .hero { padding: 48px 0 40px; }
+            .search-card { padding: 24px 20px; }
+            .result-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .result-actions { width: 100%; }
+            .mailto-btn { flex: 1; justify-content: center; }
+            .reasons-grid { grid-template-columns: 1fr; }
+            .templates-grid { grid-template-columns: 1fr; }
+        }
+
+        /* ============================================================
+           ANIMATIONS
+           ============================================================ */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-badge { animation: fadeUp 0.5s ease both; }
+        .hero h1 { animation: fadeUp 0.5s ease 0.08s both; }
+        .hero p { animation: fadeUp 0.5s ease 0.16s both; }
+        .search-card { animation: fadeUp 0.5s ease 0.24s both; }
+
+        /* ============================================================
+           SKIP LINK (a11y)
+           ============================================================ */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 16px;
+            background: var(--color-accent);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 4px;
+            z-index: 100;
+            font-size: 14px;
+        }
+        .skip-link:focus { top: 8px; }
+    </style>
+</head>
+<body>
+
+<a class="skip-link" href="#searchInput">Ir al buscador</a>
+
+<!-- Tricolor bar -->
+<div class="topbar" role="presentation"></div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<header class="hero">
+    <div class="container">
+        <span class="hero-badge">LXVI Legislatura — Directorio ciudadano</span>
+        <h1>Contacta a <em>tu diputado</em></h1>
+        <p>Encuentra el correo electrónico de tu representante federal por estado y distrito electoral. Escríbele directamente con un clic.</p>
+    </div>
+</header>
+
+<!-- ============================================================
+     SEARCH
+     ============================================================ -->
+<section class="search-section" aria-label="Buscador de diputados">
+    <div class="container">
+        <div class="search-card">
+            <label class="search-label" for="searchInput">Busca a tu diputado</label>
+            <div class="search-input-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Escribe tu estado, distrito, nombre o partido…"
+                    autocomplete="off"
+                    aria-describedby="searchHint"
+                >
+            </div>
+            <p class="search-hint" id="searchHint">
+                Ejemplo: <a href="#" class="example-query">Jalisco 5</a>,
+                <a href="#" class="example-query">Ciudad de México</a>,
+                <a href="#" class="example-query">Morena</a>,
+                <a href="#" class="example-query">CDMX sección 1234</a>
+            </p>
+            <details class="ine-tip">
+                <summary>¿No conoces tu distrito? Búscalo con tu sección del INE</summary>
+                <div class="ine-tip-content">
+                    <p>Tu credencial del INE <strong>no muestra el distrito</strong>, pero sí muestra tu <strong>sección electoral</strong> (un número de 4 dígitos). Búscala en el frente de tu credencial.</p>
+                    <p>Para buscar aquí, escribe tu <strong>estado y número de sección</strong>, por ejemplo: <a href="#" class="example-query">CDMX sección 1234</a>. Te mostraremos a qué distrito pertenece y quién es tu diputado.</p>
+                </div>
+            </details>
+            <div id="results" role="region" aria-live="polite"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     REASONS
+     ============================================================ -->
+<section class="reasons-section" id="por-que">
+    <div class="container">
+        <h2>¿Por qué contactar a tu diputado?</h2>
+        <p>Tu representante federal trabaja para ti. Estas son algunas razones para escribirle.</p>
+
+        <div class="reasons-grid">
+            <article class="reason-card">
+                <div class="reason-icon ri-green">📋</div>
+                <h3>Proponer mejoras a tu comunidad</h3>
+                <p>Tus diputados pueden impulsar proyectos de infraestructura, servicios públicos o programas que beneficien a tu colonia, municipio o estado.</p>
+            </article>
+            <article class="reason-card">
+                <div class="reason-icon ri-neutral">⚖️</div>
+                <h3>Opinar sobre leyes en discusión</h3>
+                <p>Cuando se discute una iniciativa que te afecta, tu opinión cuenta. Los diputados necesitan saber qué piensa la ciudadanía antes de votar.</p>
+            </article>
+            <article class="reason-card">
+                <div class="reason-icon ri-red">🔍</div>
+                <h3>Pedir rendición de cuentas</h3>
+                <p>Tienes derecho a saber cómo votan, a qué comisiones pertenecen y qué iniciativas han presentado. Preguntarles es un acto democrático.</p>
+            </article>
+            <article class="reason-card">
+                <div class="reason-icon ri-green">🤝</div>
+                <h3>Reportar problemas locales</h3>
+                <p>Desde baches hasta falta de servicios médicos. Tu diputado puede canalizar tus inquietudes a las autoridades correspondientes.</p>
+            </article>
+            <article class="reason-card">
+                <div class="reason-icon ri-neutral">💡</div>
+                <h3>Compartir ideas y soluciones</h3>
+                <p>Si tienes una propuesta concreta para resolver un problema social, educativo o económico, tu diputado es el canal para llevarla al Congreso.</p>
+            </article>
+            <article class="reason-card">
+                <div class="reason-icon ri-red">🗳️</div>
+                <h3>Ejercer tu ciudadanía</h3>
+                <p>La democracia no termina en las urnas. Contactar a tu representante es una de las formas más directas de participación ciudadana.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     HOW-TO
+     ============================================================ -->
+<section class="howto-section" id="como">
+    <div class="container">
+        <h2>¿Cómo funciona?</h2>
+        <div class="howto-steps">
+            <div class="howto-step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Busca tu distrito o estado</h3>
+                    <p>Escribe el nombre de tu estado, tu número de distrito electoral, el nombre de tu diputado o su partido político.</p>
+                </div>
+            </div>
+            <div class="howto-step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Encuentra a tu representante</h3>
+                    <p>Verás el nombre, partido, entidad y distrito de cada diputado que coincida con tu búsqueda.</p>
+                </div>
+            </div>
+            <div class="howto-step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Escríbele directamente</h3>
+                    <p>Haz clic en "Enviar correo" y se abrirá tu aplicación de email con la dirección de tu diputado lista para escribir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FAQ (SEO structured data)
+     ============================================================ -->
+<section class="faq-section" id="faq">
+    <div class="container">
+        <h2>Preguntas frecuentes</h2>
+
+        <div class="faq-item">
+            <div class="faq-question">¿Cómo puedo contactar a mi diputado federal?</div>
+            <div class="faq-answer">La forma más directa es enviarle un correo electrónico a su dirección institucional (@diputados.gob.mx). En esta página puedes buscar a tu diputado por estado o distrito electoral y enviarle un email con un solo clic. También puedes acudir a sus oficinas de enlace o contactarlo a través de la Cámara de Diputados en San Lázaro, Ciudad de México.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Quién es mi diputado federal?</div>
+            <div class="faq-answer">Tu diputado federal depende del distrito electoral donde estás registrado para votar. México tiene 300 distritos de mayoría relativa, cada uno con un diputado asignado. También hay 200 diputados de representación proporcional distribuidos en 5 circunscripciones. Puedes encontrar tu distrito en tu credencial del INE y buscar aquí arriba para saber quién te representa.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Cuál es el correo electrónico de los diputados?</div>
+            <div class="faq-answer">Cada diputado federal tiene un correo institucional con formato nombre.apellido@diputados.gob.mx. Estos correos son públicos y están disponibles en el sitio oficial de la Cámara de Diputados. En esta página puedes buscar el email de cualquier diputado de la LXVI Legislatura por nombre, estado o distrito.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Cómo sé cuál es mi distrito electoral?</div>
+            <div class="faq-answer">Tu distrito electoral aparece en tu credencial del INE en la sección "Distrito". También puedes consultarlo en el sitio del INE ingresando tu sección electoral. Si no tienes tu credencial a la mano, puedes buscar aquí por tu estado y revisar los distritos disponibles con sus cabeceras municipales para identificar cuál te corresponde.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Los diputados responden los correos electrónicos?</div>
+            <div class="faq-answer">Los correos institucionales son atendidos por el equipo de cada diputado. Aunque no hay garantía de respuesta individual, un mensaje claro, respetuoso y concreto tiene más probabilidades de ser considerado. Cuando muchas personas escriben sobre un mismo tema, el impacto aumenta significativamente y los equipos legislativos toman nota.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Qué le puedo escribir a mi diputado?</div>
+            <div class="faq-answer">Puedes escribirle sobre cualquier tema que te preocupe: problemas en tu comunidad, tu opinión sobre alguna ley en discusión, propuestas de mejora, solicitudes de gestión, o simplemente para pedirle que rinda cuentas sobre su trabajo legislativo. Lo importante es ser claro, respetuoso y específico en tu mensaje.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Cuántos diputados federales hay en México?</div>
+            <div class="faq-answer">La Cámara de Diputados se compone de 500 diputados federales: 300 electos por mayoría relativa (uno por cada distrito electoral) y 200 por representación proporcional (distribuidos en 5 circunscripciones plurinominales de 40 diputados cada una). La legislatura actual (LXVI) cubre el periodo 2024–2027.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Qué diferencia hay entre diputado de mayoría relativa y de representación proporcional?</div>
+            <div class="faq-answer">Un diputado de mayoría relativa (MR) ganó la elección directa en un distrito electoral específico, por lo que representa a los ciudadanos de ese distrito. Un diputado de representación proporcional (RP o plurinominal) fue asignado por el porcentaje de votos que obtuvo su partido a nivel de circunscripción. Ambos tienen las mismas funciones legislativas, pero los de MR tienen un vínculo territorial directo con los votantes de su distrito.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿De dónde provienen los datos de esta página?</div>
+            <div class="faq-answer">Toda la información se obtiene del Sistema de Información Legislativa (SITL) de la Cámara de Diputados, que es la fuente pública oficial. Los emails son institucionales y de acceso público. Los datos se verifican periódicamente contra la fuente original.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">¿Esta página es del gobierno?</div>
+            <div class="faq-answer">No. Este es un proyecto ciudadano independiente. No tenemos afiliación con ningún partido político ni con la Cámara de Diputados. Nuestro único objetivo es facilitar que la ciudadanía pueda contactar a sus representantes usando información pública oficial.</div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Schema.org (SEO) -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "¿Cómo puedo contactar a mi diputado federal?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La forma más directa es enviarle un correo electrónico a su dirección institucional (@diputados.gob.mx). En contactatudiputado.org puedes buscar a tu diputado por estado o distrito electoral y enviarle un email con un solo clic."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Quién es mi diputado federal?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tu diputado federal depende del distrito electoral donde estás registrado para votar. México tiene 300 distritos de mayoría relativa. Puedes encontrar tu distrito en tu credencial del INE y buscar en contactatudiputado.org para saber quién te representa."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cuál es el correo electrónico de los diputados?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cada diputado federal tiene un correo institucional con formato nombre.apellido@diputados.gob.mx. Estos correos son públicos y están disponibles en el sitio oficial de la Cámara de Diputados."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cómo sé cuál es mi distrito electoral?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tu distrito electoral aparece en tu credencial del INE. También puedes consultarlo en el sitio del INE ingresando tu sección electoral."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Los diputados responden los correos electrónicos?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Los correos institucionales son atendidos por el equipo de cada diputado. Un mensaje claro, respetuoso y concreto tiene más probabilidades de ser considerado. Cuando muchas personas escriben sobre un mismo tema, el impacto aumenta."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Qué le puedo escribir a mi diputado?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Puedes escribirle sobre problemas en tu comunidad, tu opinión sobre alguna ley en discusión, propuestas de mejora, solicitudes de gestión, o para pedirle rendición de cuentas. Lo importante es ser claro, respetuoso y específico."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Cuántos diputados federales hay en México?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La Cámara de Diputados se compone de 500 diputados federales: 300 electos por mayoría relativa y 200 por representación proporcional, distribuidos en 5 circunscripciones plurinominales."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Qué diferencia hay entre diputado de mayoría relativa y de representación proporcional?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Un diputado de mayoría relativa ganó la elección directa en un distrito específico. Un diputado de representación proporcional fue asignado por el porcentaje de votos de su partido. Ambos tienen las mismas funciones legislativas."
+            }
+        }
+    ]
+}
+</script>
+
+<!-- ============================================================
+     SEO CONTEXT (natural text for search engines)
+     ============================================================ -->
+<section class="seo-section" id="acerca" aria-label="Acerca de este directorio">
+    <div class="container">
+        <h2>Directorio de diputados federales de México</h2>
+        <p>Este sitio es una herramienta ciudadana que te permite encontrar y contactar a los 500 diputados federales que integran la Cámara de Diputados de México en la LXVI Legislatura (2024–2027). El directorio incluye a los 300 diputados electos por mayoría relativa en cada uno de los distritos electorales del país, así como a los 200 diputados de representación proporcional distribuidos en las cinco circunscripciones plurinominales.</p>
+        <p>Cada diputado cuenta con un correo electrónico institucional con dominio @diputados.gob.mx, que es la vía oficial para recibir comunicaciones de la ciudadanía. A través de esta página puedes buscar a tu representante por entidad federativa (estado), número de distrito electoral, nombre del diputado o partido político, y enviarle un correo electrónico directamente con un solo clic.</p>
+        <p>La participación ciudadana no se limita al día de las elecciones. Escribirle a tu diputado para expresar tu opinión sobre las leyes que se discuten, reportar problemas en tu comunidad o pedir rendición de cuentas es un derecho fundamental y una práctica que fortalece la democracia en México.</p>
+    </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer">
+    <div class="container">
+        <p>
+            Proyecto ciudadano independiente · Datos públicos del
+            <a href="https://sitl.diputados.gob.mx/LXVI_leg/info_diputados.php" target="_blank" rel="noopener">SITL — Cámara de Diputados</a>
+            <br>Sin afiliación política · LXVI Legislatura (2024–2027)
+        </p>
+    </div>
+</footer>
+
+<!-- ============================================================
+     DATA & LOGIC
+     ============================================================ -->
+<script>
+/**
+ * ============================================================
+ * DATOS DE DIPUTADOS
+ * ============================================================
+ * 
+ * Los datos se cargan automáticamente desde diputados.json
+ * que debe estar en la misma carpeta que este index.html.
+ * (Generado por scraper_diputados.py)
+ */
+
+const DIPUTADOS = [];
+
+
+/**
+ * ============================================================
+ * SEARCH ENGINE (with section lookup support)
+ * ============================================================
+ */
+
+const searchInput = document.getElementById('searchInput');
+const resultsContainer = document.getElementById('results');
+
+// Section-to-district mapping (loaded from secciones.json)
+let SECCIONES = null;
+let seccionesLoadFailed = false;
+
+// Normalize text for accent-insensitive search
+function normalize(str) {
+    return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+}
+
+// State name normalization map (common aliases)
+const ESTADO_ALIASES = {
+    'cdmx': 'ciudad de mexico', 'df': 'ciudad de mexico', 'ciudad de mexico': 'ciudad de mexico',
+    'edomex': 'mexico', 'estado de mexico': 'mexico',
+    'nl': 'nuevo leon', 'qroo': 'quintana roo', 'bc': 'baja california',
+    'bcs': 'baja california sur', 'slp': 'san luis potosi', 'ags': 'aguascalientes',
+    'coah': 'coahuila', 'chih': 'chihuahua', 'chis': 'chiapas',
+    'col': 'colima', 'dgo': 'durango', 'gro': 'guerrero', 'gto': 'guanajuato',
+    'hgo': 'hidalgo', 'jal': 'jalisco', 'mich': 'michoacan', 'mor': 'morelos',
+    'nay': 'nayarit', 'oax': 'oaxaca', 'pue': 'puebla', 'qro': 'queretaro',
+    'sin': 'sinaloa', 'son': 'sonora', 'tab': 'tabasco', 'tamps': 'tamaulipas',
+    'tlax': 'tlaxcala', 'ver': 'veracruz', 'yuc': 'yucatan', 'zac': 'zacatecas',
+    'camp': 'campeche',
+};
+
+/**
+ * Detect if query contains a section number pattern:
+ * "[state] seccion NNNN" or "[state] sección NNNN" or "[state] NNNN"
+ */
+function detectSection(query) {
+    const q = normalize(query);
+    // Match patterns like "cdmx seccion 1234" or "jalisco 1234"
+    const match = q.match(/^(.+?)\s+(?:seccion\s+)?(\d{1,4})\s*$/);
+    if (!match) return null;
+
+    let estadoInput = match[1].trim();
+    const seccion = parseInt(match[2], 10);
+
+    // Remove trailing "seccion" if pattern was "cdmx 1234 seccion" (unlikely but safe)
+    estadoInput = estadoInput.replace(/\s*seccion\s*$/, '').trim();
+
+    // Resolve alias
+    const estadoNorm = ESTADO_ALIASES[estadoInput] || estadoInput;
+
+    return { estado: estadoNorm, seccion };
+}
+
+function lookupSection(estado, seccion) {
+    if (!SECCIONES) return null;
+
+    // Find matching state key
+    const estadoKey = Object.keys(SECCIONES).find(k => normalize(k) === estado);
+    if (!estadoKey) return null;
+
+    const distrito = SECCIONES[estadoKey][String(seccion)];
+    if (!distrito) return null;
+
+    return { estado: estadoKey, distrito, seccion };
+}
+
+function search(query) {
+    if (!query || query.length < 2) {
+        resultsContainer.innerHTML = '';
+        return;
+    }
+
+    // Check for section lookup
+    const sectionQuery = detectSection(query);
+    if (sectionQuery) {
+        if (!SECCIONES && !seccionesLoadFailed) {
+            resultsContainer.innerHTML = `
+                <div class="section-result">
+                    Cargando catálogo de secciones electorales…
+                </div>
+            `;
+            return;
+        }
+
+        if (seccionesLoadFailed) {
+            // No secciones.json available, show helpful message
+            resultsContainer.innerHTML = `
+                <div class="section-result">
+                    <p>La búsqueda por sección electoral aún no está disponible.</p>
+                    <p>Puedes consultar tu distrito en el <a href="https://portalanterior.ine.mx/archivos3/portal/historico/contenido/Ubica_tu_seccion/" target="_blank" rel="noopener">sitio del INE</a> o buscar aquí por tu estado para ver todos los distritos.</p>
+                </div>
+            `;
+            return;
+        }
+
+        const result = lookupSection(sectionQuery.estado, sectionQuery.seccion);
+        if (result) {
+            // Found section → show district match, then filter diputados by that district
+            const distNum = String(result.distrito);
+            const matches = DIPUTADOS.filter(d => {
+                const entidadMatch = normalize(d.entidad) === normalize(result.estado);
+                const distritoMatch = String(d.numero_distrito) === distNum;
+                return entidadMatch && distritoMatch && d.tipo_eleccion === 'Mayoría Relativa';
+            });
+
+            const sectionCard = `
+                <div class="section-result">
+                    Tu sección <strong>${sectionQuery.seccion}</strong> de <strong>${result.estado}</strong>
+                    pertenece al <strong>Distrito Federal ${result.distrito}</strong>.
+                </div>
+            `;
+
+            if (matches.length > 0) {
+                const items = matches.map((d, idx) => renderResultItem(d, idx)).join('');
+                resultsContainer.innerHTML = sectionCard + `
+                    <div class="result-count">Tu diputado de distrito:</div>
+                    ${items}
+                `;
+            } else {
+                resultsContainer.innerHTML = sectionCard + `
+                    <div class="result-count">Busca "${result.estado} ${distNum}" para ver todos los representantes de tu distrito.</div>
+                `;
+            }
+            return;
+        } else {
+            resultsContainer.innerHTML = `
+                <div class="section-result">
+                    No se encontró la sección <strong>${sectionQuery.seccion}</strong> en <strong>${sectionQuery.estado}</strong>.
+                    Verifica el número en tu credencial del INE.
+                </div>
+            `;
+            return;
+        }
+    }
+
+    // Standard search
+    const terms = normalize(query).split(/\s+/);
+
+    const matches = DIPUTADOS.filter(d => {
+        const searchable = normalize(
+            `${d.nombre} ${d.entidad} ${d.distrito} ${d.numero_distrito} ${d.partido} ${d.tipo_eleccion}`
+        );
+        return terms.every(term => searchable.includes(term));
+    });
+
+    render(matches, query);
+}
+
+function renderResultItem(d, idx) {
+    const tipoLabel = d.tipo_eleccion === 'Mayoría Relativa' ? 'MR' : 'RP';
+    const uid = `dip-${d.sitl_id || idx}`;
+
+    return `
+        <div class="result-item" id="${uid}">
+            <div class="result-info">
+                <div class="result-name">${escapeHtml(d.nombre)}</div>
+                <div class="result-meta">
+                    <span>${escapeHtml(d.entidad)} · ${escapeHtml(d.distrito)}</span>
+                    <span class="result-partido">${escapeHtml(d.partido || '—')}</span>
+                    <span style="color:var(--color-text-muted)">${tipoLabel}</span>
+                </div>
+            </div>
+            <div class="result-actions">
+                ${d.email ? `
+                <button class="mailto-btn" onclick="openTemplates('${uid}')" title="Escribirle a ${escapeHtml(d.nombre)}">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    Escribirle
+                </button>
+                ` : '<span style="color:var(--color-text-muted);font-size:14px">Sin email</span>'}
+                <button class="share-btn" onclick="shareCard('${escapeAttr(d.nombre)}', '${escapeAttr(d.entidad)}', '${escapeAttr(d.distrito)}', '${escapeAttr(d.partido)}')" title="Compartir">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                </button>
+            </div>
+            ${d.email ? `<div class="templates-panel" id="tpl-${uid}" hidden>${renderTemplates(d)}</div>` : ''}
+        </div>
+    `;
+}
+
+function render(matches, query) {
+    if (matches.length === 0) {
+        resultsContainer.innerHTML = `
+            <div class="no-results">
+                <div class="emoji">🔎</div>
+                <p>No se encontraron resultados para "<strong>${escapeHtml(query)}</strong>"</p>
+                <p>Intenta con el nombre de tu estado o número de distrito.</p>
+            </div>
+        `;
+        return;
+    }
+
+    const countText = matches.length === 1
+        ? '1 diputado encontrado'
+        : `${matches.length} diputados encontrados`;
+
+    const items = matches.slice(0, 50).map((d, idx) => renderResultItem(d, idx)).join('');
+
+    resultsContainer.innerHTML = `
+        <div class="result-count">${countText}${matches.length > 50 ? ' (mostrando 50)' : ''}</div>
+        ${items}
+    `;
+}
+
+function escapeHtml(str) {
+    const div = document.createElement('div');
+    div.textContent = str || '';
+    return div.innerHTML;
+}
+
+function escapeAttr(str) {
+    return (str || '').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+}
+
+/**
+ * ============================================================
+ * EMAIL TEMPLATES
+ * ============================================================
+ */
+
+const TEMPLATES = [
+    {
+        id: 'general',
+        label: '✉️ Mensaje general',
+        subject: 'Mensaje de un ciudadano de su distrito',
+        body: (d) => `Estimado/a Dip. ${d.nombre}:
+
+Le escribo como ciudadano/a de ${d.entidad} para expresarle mi punto de vista sobre un tema que considero importante para nuestra comunidad.
+
+[Describe aquí tu inquietud, propuesta o comentario]
+
+Le agradezco su atención y quedo en espera de su respuesta.
+
+Atentamente,
+[Tu nombre]
+${d.entidad}`
+    },
+    {
+        id: 'problema',
+        label: '🔧 Reportar un problema',
+        subject: 'Reporte ciudadano — Problema en la comunidad',
+        body: (d) => `Estimado/a Dip. ${d.nombre}:
+
+Me dirijo a usted como habitante de ${d.entidad} para informarle sobre un problema que afecta a nuestra comunidad:
+
+Problema: [Describe el problema: baches, falta de servicios, inseguridad, etc.]
+Ubicación: [Colonia, municipio o zona afectada]
+Desde cuándo: [Tiempo que lleva el problema]
+A quiénes afecta: [Número aproximado de personas o familias]
+
+Le solicito respetuosamente su intervención para canalizar este asunto a las autoridades competentes.
+
+Quedo a sus órdenes para proporcionar información adicional.
+
+Atentamente,
+[Tu nombre]
+[Tu colonia/municipio], ${d.entidad}`
+    },
+    {
+        id: 'ley',
+        label: '⚖️ Opinar sobre una ley',
+        subject: 'Opinión ciudadana sobre iniciativa legislativa',
+        body: (d) => `Estimado/a Dip. ${d.nombre}:
+
+Como ciudadano/a de ${d.entidad} y su representado/a, le escribo para compartirle mi postura respecto a la siguiente iniciativa o tema legislativo:
+
+Tema: [Nombre de la ley o iniciativa]
+Mi postura: [A favor / En contra / Con reservas]
+Razón: [Explica brevemente por qué]
+
+Le pido que considere la opinión de sus representados al momento de votar sobre este tema.
+
+Agradezco su labor legislativa y su atención a este mensaje.
+
+Atentamente,
+[Tu nombre]
+${d.entidad}`
+    },
+    {
+        id: 'cuentas',
+        label: '🔍 Pedir rendición de cuentas',
+        subject: 'Solicitud de información sobre su labor legislativa',
+        body: (d) => `Estimado/a Dip. ${d.nombre}:
+
+Como ciudadano/a de ${d.entidad}, me gustaría conocer más sobre su trabajo legislativo. Le solicito respetuosamente la siguiente información:
+
+1. ¿Qué iniciativas ha presentado en beneficio de nuestro distrito/estado?
+2. ¿Cómo ha votado en los temas más relevantes de esta legislatura?
+3. ¿Cuáles son sus prioridades legislativas para los próximos meses?
+
+Considero que la comunicación entre representantes y ciudadanos fortalece nuestra democracia.
+
+Agradezco de antemano su respuesta.
+
+Atentamente,
+[Tu nombre]
+${d.entidad}`
+    }
+];
+
+function renderTemplates(d) {
+    const cards = TEMPLATES.map(t => {
+        const mailto = `mailto:${d.email}?subject=${encodeURIComponent(t.subject)}&body=${encodeURIComponent(t.body(d))}`;
+        return `
+            <a class="template-card" href="${mailto}" onclick="trackMailto('${escapeAttr(d.entidad)}', '${escapeAttr(d.nombre)}', '${t.id}')">
+                <span class="template-label">${t.label}</span>
+                <span class="template-arrow">→</span>
+            </a>
+        `;
+    }).join('');
+
+    return `
+        <p class="templates-title">Elige un tipo de mensaje:</p>
+        <div class="templates-grid">${cards}</div>
+        <p class="templates-hint">Se abrirá tu app de correo con un borrador editable. Personalízalo antes de enviar.</p>
+    `;
+}
+
+function openTemplates(uid) {
+    const panel = document.getElementById('tpl-' + uid);
+    if (!panel) return;
+
+    // Close any other open panel
+    document.querySelectorAll('.templates-panel:not([hidden])').forEach(p => {
+        if (p.id !== 'tpl-' + uid) p.hidden = true;
+    });
+
+    panel.hidden = !panel.hidden;
+
+    if (!panel.hidden) {
+        panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+}
+
+
+/**
+ * ============================================================
+ * SHARE CARD (generates image via Canvas API)
+ * ============================================================
+ */
+
+function shareCard(nombre, entidad, distrito, partido) {
+    trackShare(entidad);
+    const canvas = document.createElement('canvas');
+    canvas.width = 1080;
+    canvas.height = 1080;
+    const ctx = canvas.getContext('2d');
+
+    // Background
+    ctx.fillStyle = '#FAFAF7';
+    ctx.fillRect(0, 0, 1080, 1080);
+
+    // Tricolor top bar
+    ctx.fillStyle = '#006847';
+    ctx.fillRect(0, 0, 360, 6);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(360, 0, 360, 6);
+    ctx.fillStyle = '#CE1126';
+    ctx.fillRect(720, 0, 360, 6);
+
+    // Green left accent
+    ctx.fillStyle = '#006847';
+    ctx.fillRect(0, 6, 6, 1074);
+
+    // Badge
+    ctx.font = '600 22px sans-serif';
+    ctx.fillStyle = '#006847';
+    const badgeText = '¿YA LE ESCRIBISTE A TU DIPUTADO?';
+    const badgeW = ctx.measureText(badgeText).width;
+    const badgeX = (1080 - badgeW) / 2;
+
+    ctx.fillStyle = '#E8F5EE';
+    roundRect(ctx, badgeX - 20, 240, badgeW + 40, 42, 21);
+    ctx.fill();
+    ctx.fillStyle = '#006847';
+    ctx.fillText(badgeText, badgeX, 268);
+
+    // Name
+    ctx.font = '700 52px Georgia, serif';
+    ctx.fillStyle = '#1A1A1A';
+    const nameLines = wrapText(ctx, nombre, 900);
+    let ny = 360;
+    nameLines.forEach(line => {
+        const lw = ctx.measureText(line).width;
+        ctx.fillText(line, (1080 - lw) / 2, ny);
+        ny += 64;
+    });
+
+    // Info line
+    ctx.font = '400 30px sans-serif';
+    ctx.fillStyle = '#5A5A5A';
+    const infoText = `${entidad} · ${distrito}${partido ? ' · ' + partido : ''}`;
+    const iw = ctx.measureText(infoText).width;
+    ctx.fillText(infoText, (1080 - iw) / 2, ny + 30);
+
+    // Divider
+    ctx.fillStyle = '#E5E5E0';
+    ctx.fillRect(340, ny + 80, 400, 2);
+
+    // CTA
+    ctx.font = '500 28px sans-serif';
+    ctx.fillStyle = '#5A5A5A';
+    const cta1 = 'Encuentra a tu representante federal en';
+    const c1w = ctx.measureText(cta1).width;
+    ctx.fillText(cta1, (1080 - c1w) / 2, ny + 150);
+
+    ctx.font = '700 34px sans-serif';
+    ctx.fillStyle = '#006847';
+    const cta2 = 'contactatudiputado.org';
+    const c2w = ctx.measureText(cta2).width;
+    ctx.fillText(cta2, (1080 - c2w) / 2, ny + 196);
+
+    // Bottom tricolor
+    ctx.fillStyle = '#006847';
+    ctx.fillRect(0, 1074, 360, 6);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(360, 1074, 360, 6);
+    ctx.fillStyle = '#CE1126';
+    ctx.fillRect(720, 1074, 360, 6);
+
+    // Convert to blob and share/download
+    canvas.toBlob(blob => {
+        const file = new File([blob], 'contacta-tu-diputado.png', { type: 'image/png' });
+
+        // Try native share (mobile)
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            navigator.share({
+                title: `¿Ya le escribiste a ${nombre}?`,
+                text: `Encuentra a tu diputado federal y escríbele en contactatudiputado.org`,
+                files: [file]
+            }).catch(() => downloadImage(blob));
+        } else {
+            // Fallback: download
+            downloadImage(blob);
+        }
+    }, 'image/png');
+}
+
+function downloadImage(blob) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'contacta-tu-diputado.png';
+    a.click();
+    URL.revokeObjectURL(url);
+}
+
+function wrapText(ctx, text, maxWidth) {
+    const words = text.split(' ');
+    const lines = [];
+    let line = '';
+    for (const word of words) {
+        const test = line + (line ? ' ' : '') + word;
+        if (ctx.measureText(test).width > maxWidth && line) {
+            lines.push(line);
+            line = word;
+        } else {
+            line = test;
+        }
+    }
+    if (line) lines.push(line);
+    return lines;
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+}
+
+/**
+ * ============================================================
+ * ANALYTICS (GoatCounter events)
+ * ============================================================
+ * Trackea eventos sin datos personales:
+ *   - mailto: entidad + tipo de plantilla (no el email ni nombre del usuario)
+ *   - share: entidad del diputado compartido
+ *   - search: término de búsqueda (solo si tiene resultados)
+ */
+
+function gcEvent(eventName, title) {
+    if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({
+            path: 'evento/' + eventName,
+            title: title || eventName,
+            event: true,
+        });
+    }
+}
+
+function trackMailto(entidad, nombre, templateId) {
+    gcEvent('mailto/' + templateId, entidad + ' — ' + templateId);
+}
+
+function trackShare(entidad) {
+    gcEvent('share', entidad);
+}
+
+
+// Debounce
+let timer;
+searchInput.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => search(searchInput.value), 200);
+});
+
+// Example queries
+document.querySelectorAll('.example-query').forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        searchInput.value = link.textContent;
+        search(link.textContent);
+        searchInput.focus();
+    });
+});
+
+// FAQ toggles
+document.querySelectorAll('.faq-question').forEach(q => {
+    q.addEventListener('click', () => {
+        q.parentElement.classList.toggle('open');
+    });
+});
+
+// URL query param support (for shared links)
+const urlParams = new URLSearchParams(window.location.search);
+const initialQuery = urlParams.get('q');
+if (initialQuery) {
+    searchInput.value = initialQuery;
+    search(initialQuery);
+}
+
+
+/**
+ * ============================================================
+ * CARGA DE DATOS DESDE diputados.json y secciones.json
+ * ============================================================
+ */
+
+fetch('diputados.json')
+    .then(r => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+    })
+    .then(data => {
+        DIPUTADOS.push(...data.diputados);
+        // Run search if there was an initial query from URL
+        if (searchInput.value) search(searchInput.value);
+    })
+    .catch(err => {
+        resultsContainer.innerHTML = `
+            <div class="no-results">
+                <div class="emoji">⚠️</div>
+                <p>No se pudieron cargar los datos.</p>
+                <p>Verifica que <strong>diputados.json</strong> esté en la misma carpeta que index.html.</p>
+            </div>
+        `;
+    });
+
+// Load secciones.json (optional — section lookup won't work without it)
+fetch('secciones.json')
+    .then(r => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+    })
+    .then(data => {
+        SECCIONES = data;
+        // Re-run search in case user was waiting for section lookup
+        if (searchInput.value) search(searchInput.value);
+    })
+    .catch(err => {
+        seccionesLoadFailed = true;
+    });
+
+// Register Service Worker (PWA offline support)
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+    });
+}
+</script>
+
+</body>
+</html>
